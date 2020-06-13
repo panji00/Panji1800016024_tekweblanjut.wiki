@@ -31,6 +31,11 @@ output sebagai berikut;
 ![image](https://user-images.githubusercontent.com/62321290/84572033-8e8b2b00-adc1-11ea-9099-1e7285a628a6.png)
 Code sebagai berikut;
 ![image](https://user-images.githubusercontent.com/62321290/84572076-cc884f00-adc1-11ea-86fc-a0295423ab77.png)
+kemudian kembali pada form yang telaj kita buat kemudian mengimputkan data seperti gambar berikut;
+![image](https://user-images.githubusercontent.com/62321290/84572137-428cb600-adc2-11ea-8360-b9fa7b01a3ff.png)
+lalu klik kirim maka data yang kita inputkan tadi berubah menjadi tampilan seperti ini;
+![image](https://user-images.githubusercontent.com/62321290/84572160-736ceb00-adc2-11ea-8f50-f9b6c27c4741.png)
+
 
 
 
