@@ -12,8 +12,16 @@ Kemudian menambah atribut Field yaitu field type dan nama;
 Pada program yg kita buat kali ini mengimputkan Atribut field NIM, Nama dan Jenis Kelamin. seperti gambar dibawah ini;
 ![image](https://user-images.githubusercontent.com/62321290/84571331-c17ef000-adbc-11ea-8cc4-3116bb26deee.png)
 untuk Atribut Field pada Jenis Kelamin diberi atribut radio pada Jenis Kelamin, karena Jenis kelamin yg kita inputkan ada 2 pilihan maka kita memilih salah satu dengan menggunakan atribut radio seperti gambar dibawah ini;
-![image](https://user-images.githubusercontent.com/62321290/84571415-2cc8c200-adbd-11ea-9ea6-04436f3318d5.png).
+![image](https://user-images.githubusercontent.com/62321290/84571415-2cc8c200-adbd-11ea-9ea6-04436f3318d5.png)
 Lanjut kemudian membuat kolom Pogram Studi seperti gambar dibawah ini;
 ![image](https://user-images.githubusercontent.com/62321290/84571674-e5433580-adbe-11ea-8a11-b3a175466d8b.png)
+pada atribut diatas kita menambahkan Atribut Select dan Option 
+Pada Atribut Select merupakan Tag yg user gunakan untuk memilih data yang sudah disediakan. Atribut Select selalu diikuti oleh Atribut Option yang digunakan untuk membuat pilihan.
+lalu lanjut dengan membuat atribut Submit yang merupakan Button untuk memproses data imputan pada Form.
+![image](https://user-images.githubusercontent.com/62321290/84571777-c5604180-adbf-11ea-97e8-9a282b623e44.png)
+untuk lebih jelasnya codenya seperti dibawah ini;
+![image](https://user-images.githubusercontent.com/62321290/84571797-ed4fa500-adbf-11ea-9193-f042ed4c6d88.png)
+
+
 
 
