@@ -26,6 +26,10 @@ kemudian Setelah semua selesai kemudian disave pada folder yang berada pada C/xa
 Setelah itu kemudian jalankan web browser. Tuliskan alamat http://localhost/tugas/biodata.html
 Maka akan muncul Form yang kita buat;
 ![image](https://user-images.githubusercontent.com/62321290/84571972-28060d00-adc1-11ea-8450-f2e19be36107.png)
+Selanjutnta menuliskan kode PHP untuk menangani input dari form di atas sehingga dapat menampilkan
+output sebagai berikut;
+![image](https://user-images.githubusercontent.com/62321290/84572033-8e8b2b00-adc1-11ea-9099-1e7285a628a6.png)
+
 
 
 
