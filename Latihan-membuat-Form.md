@@ -35,6 +35,25 @@ kemudian kembali pada form yang telaj kita buat kemudian mengimputkan data seper
 ![image](https://user-images.githubusercontent.com/62321290/84572137-428cb600-adc2-11ea-8360-b9fa7b01a3ff.png)
 lalu klik kirim maka data yang kita inputkan tadi berubah menjadi tampilan seperti ini;
 ![image](https://user-images.githubusercontent.com/62321290/84572160-736ceb00-adc2-11ea-8f50-f9b6c27c4741.png)
+selanjutnya untuk menjawab soal no 2 kita liat code sebagai berikut
+![image](https://user-images.githubusercontent.com/62321290/84572234-e37b7100-adc2-11ea-8c9b-1af43bdf4082.png)
+pada code diatas kita menambahkan Atribut Checkbox yaitu atribut yang dapat diceklik oleh user seperti gambar dibawah ini;
+![image](https://user-images.githubusercontent.com/62321290/84572310-51c03380-adc3-11ea-9499-6d17141c8513.png)
+gambar diatas penggunaan atribut Checkbox pada form yang telah kita buat.
+
+kemudian tampilan pada Form yang kita sudah buat adalah;
+![image](https://user-images.githubusercontent.com/62321290/84572348-87651c80-adc3-11ea-907a-9016b00ea8ab.png)
+Kemudian buatlah file php dengan nama mhs.php untuk menangani input tadi
+sehingga menghasilkan tampilan seperti berikut;
+![image](https://user-images.githubusercontent.com/62321290/84572383-bb404200-adc3-11ea-86e1-b7211071a21f.png)
+code sebagai berikut;
+![image](https://user-images.githubusercontent.com/62321290/84572399-d317c600-adc3-11ea-8b19-ccbd7fc229ff.png)
+kembali ke form yang telah kita buat lalu kita inputkan data sebagai berikut;
+![image](https://user-images.githubusercontent.com/62321290/84572423-08241880-adc4-11ea-9863-dc1d8ceef175.png)
+lalu klik kirim maka tampilan sebagai berikut;
+![image](https://user-images.githubusercontent.com/62321290/84572438-2853d780-adc4-11ea-8cf7-18d753585f2c.png)
+sekian laporan saya akhiri Wasalamualikum Wr.Wb
+
 
 
 
