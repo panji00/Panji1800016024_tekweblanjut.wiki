@@ -21,6 +21,12 @@ lalu lanjut dengan membuat atribut Submit yang merupakan Button untuk memproses 
 ![image](https://user-images.githubusercontent.com/62321290/84571777-c5604180-adbf-11ea-97e8-9a282b623e44.png)
 untuk lebih jelasnya codenya seperti dibawah ini;
 ![image](https://user-images.githubusercontent.com/62321290/84571797-ed4fa500-adbf-11ea-9193-f042ed4c6d88.png)
+kemudian Setelah semua selesai kemudian disave pada folder yang berada pada C/xampp/hatdocs/folder yang kita buat seperti gambar dibawah ini;
+![image](https://user-images.githubusercontent.com/62321290/84571932-d9f10980-adc0-11ea-8937-fd7086fc5e9d.png)
+Setelah itu kemudian jalankan web browser. Tuliskan alamat http://localhost/tugas/biodata.html
+Maka akan muncul Form yang kita buat;
+![image](https://user-images.githubusercontent.com/62321290/84571972-28060d00-adc1-11ea-8450-f2e19be36107.png)
+
 
 
 
