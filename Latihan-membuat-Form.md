@@ -9,6 +9,9 @@ yang pertama untuk membuat form adalah membuat atribut ACTION, untuk mengisinya 
 Kemudian menambah atribut Field yaitu field type dan nama;
 1. Fiel type merupakan type dari field. Dan 
 2. Field name merupakan nama dari field yang akan menjadi kunci dan variabel di dalam program.
-Pada program yg kita buat kali ini mengimputkan field NIM, Nama dan Jenis Kelamin. seperti gambar dibawah ini;
+Pada program yg kita buat kali ini mengimputkan Atribut field NIM, Nama dan Jenis Kelamin. seperti gambar dibawah ini;
 ![image](https://user-images.githubusercontent.com/62321290/84571331-c17ef000-adbc-11ea-8cc4-3116bb26deee.png)
+untuk Atribut Field pada Jenis Kelamin diberi atribut radio pada Jenis Kelamin seperti gambar dibawah ini;
+![image](https://user-images.githubusercontent.com/62321290/84571415-2cc8c200-adbd-11ea-9ea6-04436f3318d5.png)
+
 
