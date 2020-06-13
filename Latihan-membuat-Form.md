@@ -29,6 +29,9 @@ Maka akan muncul Form yang kita buat;
 Selanjutnta menuliskan kode PHP untuk menangani input dari form di atas sehingga dapat menampilkan
 output sebagai berikut;
 ![image](https://user-images.githubusercontent.com/62321290/84572033-8e8b2b00-adc1-11ea-9099-1e7285a628a6.png)
+Code sebagai berikut;
+![image](https://user-images.githubusercontent.com/62321290/84572076-cc884f00-adc1-11ea-86fc-a0295423ab77.png)
+
 
 
 
