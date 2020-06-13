@@ -20,7 +20,7 @@ Pada Atribut Select merupakan Tag yg user gunakan untuk memilih data yang sudah 
 lalu lanjut dengan membuat atribut Submit yang merupakan Button untuk memproses data imputan pada Form.
 ![image](https://user-images.githubusercontent.com/62321290/84571777-c5604180-adbf-11ea-97e8-9a282b623e44.png)
 untuk lebih jelasnya codenya seperti dibawah ini;
-![image](https://user-images.githubusercontent.com/62321290/84571797-ed4fa500-adbf-11ea-9193-f042ed4c6d88.png)
+![image](https://user-images.githubusercontent.com/62321290/84572088-f0e42b80-adc1-11ea-8e81-34453d5fc628.png)
 kemudian Setelah semua selesai kemudian disave pada folder yang berada pada C/xampp/hatdocs/folder yang kita buat seperti gambar dibawah ini;
 ![image](https://user-images.githubusercontent.com/62321290/84571932-d9f10980-adc0-11ea-8937-fd7086fc5e9d.png)
 Setelah itu kemudian jalankan web browser. Tuliskan alamat http://localhost/tugas/biodata.html
