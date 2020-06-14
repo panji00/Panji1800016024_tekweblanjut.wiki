@@ -40,9 +40,11 @@ selanjutnya untuk menjawab soal no 2 kita liat code sebagai berikut
 pada code diatas kita membuat atribut Textarea yaitu membuat sebuah kontrol input multibaris.
 untuk mangimputkan alamat user seperti pada code berikut;
 ![image](https://user-images.githubusercontent.com/62321290/84591301-766de700-ae67-11ea-9ddc-51f132fbd5ff.png)
-kemudian kita menambahkan Atribut Checkbox yaitu atribut yang dapat diceklis oleh user,
-seperti gambar dibawah ini;
+
+kemudian kita menambahkan Atribut Checkbox yaitu atribut yang dapat diceklis oleh user, seperti gambar dibawah ini;
+
 ![image](https://user-images.githubusercontent.com/62321290/84572310-51c03380-adc3-11ea-9499-6d17141c8513.png)
+
 gambar diatas penggunaan atribut Checkbox pada form yang telah kita buat.
 codenya sebagai berikut;
 ![image](https://user-images.githubusercontent.com/62321290/84591350-c0ef6380-ae67-11ea-8d2f-847274eb6868.png)
